@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📜 Transaction History</h1>
+
+    {% if history %}
+
+        <ul>
+
+        {% for transaction in history %}
+
+            <li>{{ transaction }}</li>
+
+        {% endfor %}
+
+        </ul>
+
+    {% else %}
+
+        <p>No transactions yet.</p>
+
+    {% endif %}
+
+    <br>
+
+    <a href="/dashboard">
+        <button>⬅ Back</button>
+    </a>
+
+</div>
+
+</body>
+</html>

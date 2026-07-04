@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change PIN</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🔑 Change PIN</h1>
+
+    <form action="/change_pin" method="POST">
+
+        <input
+            type="password"
+            name="old_pin"
+            placeholder="Current PIN"
+            required>
+
+        <br><br>
+
+        <input
+            type="password"
+            name="new_pin"
+            placeholder="New PIN"
+            required>
+
+        <br><br>
+
+        <button type="submit">Change PIN</button>
+
+    </form>
+
+    <br>
+
+    <a href="/dashboard">
+        <button>⬅ Back</button>
+    </a>
+
+</div>
+
+</body>
+</html>
